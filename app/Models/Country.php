@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Country extends Model
 {
@@ -11,4 +12,9 @@ class Country extends Model
         'currency',
         'region'
     ];
+
+    public function economicIndicators(): HasMany
+    {
+        return $this->hasMany(EconomicIndicator::class);
+    }
 }
