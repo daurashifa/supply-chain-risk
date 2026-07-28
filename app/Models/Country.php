@@ -9,9 +9,22 @@ class Country extends Model
 {
     protected $fillable = [
         'name',
+        'iso_code',
+        'capital',
         'currency',
-        'region'
+        'currency_code',
+        'region',
+        'subregion',
+        'population',
+        'latitude',
+        'longitude',
+        'flag_url'
     ];
+
+    public function getCodeAttribute()
+    {
+        return $this->attributes['iso_code'] ?? $this->attributes['code'] ?? null;
+    }
 
     public function economicIndicators(): HasMany
     {

@@ -14,30 +14,40 @@
 
     <nav class="mt-6">
 
-        <a href="#" class="block px-6 py-3 hover:bg-blue-700">
-            <i class="fas fa-house mr-2"></i> Dashboard
-        </a>
+    <a href="{{ route('dashboard') }}" class="block px-6 py-3 hover:bg-blue-700">
+        <i class="fas fa-house mr-2"></i> Dashboard
+    </a>
 
-        <a href="#" class="block px-6 py-3 hover:bg-blue-700">
-            <i class="fas fa-globe mr-2"></i> Countries
-        </a>
+    <a href="/countries" class="block px-6 py-3 hover:bg-blue-700">
+        <i class="fas fa-globe mr-2"></i> Countries
+    </a>
 
-        <a href="#" class="block px-6 py-3 hover:bg-blue-700">
-            <i class="fas fa-cloud-sun mr-2"></i> Weather
-        </a>
+    <a href="{{ route('weather') }}" class="block px-6 py-3 hover:bg-blue-700">
+    <i class="fas fa-cloud-sun mr-2"></i> Weather
+</a>
+    <a href="{{ route('currency') }}" class="block px-6 py-3 hover:bg-blue-700">
+        <i class="fas fa-dollar-sign mr-2"></i> Currency
+    </a>
 
-        <a href="#" class="block px-6 py-3 hover:bg-blue-700">
-            <i class="fas fa-dollar-sign mr-2"></i> Currency
-        </a>
+    <a href="{{ route('news') }}" class="block px-6 py-3 hover:bg-blue-700">
+        <i class="fas fa-newspaper mr-2"></i> News
+    </a>
 
-        <a href="#" class="block px-6 py-3 hover:bg-blue-700">
-            <i class="fas fa-newspaper mr-2"></i> News
-        </a>
+<a href="{{ route('ports') }}" class="block px-6 py-3 hover:bg-blue-700">
+    <i class="fas fa-anchor mr-2"></i> Port Dashboard
+</a>
 
-        <a href="#" class="block px-6 py-3 hover:bg-blue-700">
-            <i class="fas fa-chart-line mr-2"></i> Analytics
-        </a>
+<a href="{{ route('favorites') }}" class="block px-6 py-3 hover:bg-blue-700">
+    <i class="fas fa-star mr-2"></i> Favorite Monitoring
+</a>
+    <a href="{{ route('analytics') }}" class="block px-6 py-3 hover:bg-blue-700">
+        <i class="fas fa-chart-line mr-2"></i> Analytics
+    </a>
 
-    </nav>
+    <a href="{{ route('visualization') }}" class="block px-6 py-3 hover:bg-blue-700">
+        <i class="fas fa-chart-pie mr-2"></i> Data Visualization
+    </a>
+
+</nav>
 
 </div>

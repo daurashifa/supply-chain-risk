@@ -17,10 +17,10 @@ class CountryController extends Controller
         return "Data negara berhasil disimpan!";
     }
 
-    public function index()
-    {
-        $countries = Country::all();
+   public function index()
+{
+    $countries = Country::all();
 
-        return $countries;
-    }
+    return view('countries.index', compact('countries'));
+}
 }
